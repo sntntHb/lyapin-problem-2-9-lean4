@@ -1,5 +1,7 @@
 # Complete Resolution of Lyapin's Notebook Problem 2.9 (`MATH-10008`, V. A. Makaridina): Varieties of Ordered Semigroups with Only the Trivial Order
 
+[![unsolved-science PR #4903](https://img.shields.io/badge/unsolved--science-PR%20%234903-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4903)
+
 This repository contains a complete, machine-verified resolution of **Problem 2.9** (V. A. Makaridina) from:
 
 > *The Lyapin's Notebook: a collection of unsolved problems in Semigroup Theory* (`arXiv:2604.04763`, April 2026, Section 2; continuation of *The Sverdlovsk Notebook*).
