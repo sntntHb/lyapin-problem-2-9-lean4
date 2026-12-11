@@ -2,6 +2,7 @@
 
 [![unsolved-science PR #4903](https://img.shields.io/badge/unsolved--science-PR%20%234903-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4903)
 [![Verify Lean 4](https://github.com/sntntHb/lyapin-problem-2-9-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/lyapin-problem-2-9-lean4/actions/workflows/verify.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25075915.svg)](https://doi.org/10.5281/zenodo.25075915)
 
 This repository contains a complete, machine-verified resolution of **Problem 2.9** (V. A. Makaridina) from:
 
